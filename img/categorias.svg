@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="system-ui,Segoe UI,Arial" font-size="14">
+<title>Categorías de armas</title>
+<rect width="900" height="470" fill="#fff"/>
+<text x="450" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2328">Categorías de las armas (las que más caen)</text>
+<g>
+<rect x="20" y="45" width="860" height="44" rx="8" fill="#eef1f4"/><text x="35" y="73" font-weight="700">1ª</text><text x="85" y="73">Armas de fuego cortas: pistolas y revólveres (cañón ≤ 30 cm o longitud ≤ 60 cm)</text>
+<rect x="20" y="95" width="860" height="62" rx="8" fill="#e5f4e4"/><text x="35" y="122" font-weight="700">2ª</text><text x="85" y="117">2ª.1 Largas para vigilancia y guardería</text><text x="85" y="140" font-weight="700" fill="#2f6b3a">2ª.2 Largas rayadas para caza mayor + cañones estriados adaptables → LICENCIA D</text>
+<rect x="20" y="163" width="860" height="84" rx="8" fill="#e7f1fb"/><text x="35" y="190" font-weight="700">3ª</text><text x="85" y="185">3ª.1 Largas rayadas 5,6 mm (.22 anular) de tiro deportivo</text><text x="85" y="208" font-weight="700" fill="#1f5c99">3ª.2 Escopetas y armas largas de ánima lisa → LICENCIA E</text><text x="85" y="231">3ª.3 Aire o gas comprimido de más de 24,2 julios (asimiladas a escopetas)</text>
+<rect x="20" y="253" width="860" height="62" rx="8" fill="#f9eeda"/><text x="35" y="280" font-weight="700">4ª</text><text x="85" y="275">4ª.1 Aire comprimido hasta 24,2 J: repetición, semiautomáticas y revólveres doble acción</text><text x="85" y="298">4ª.2 Aire comprimido de un solo tiro y revólveres de acción simple (no pasan revista)</text>
+<rect x="20" y="321" width="860" height="40" rx="8" fill="#eef1f4"/><text x="35" y="346" font-weight="700">5ª · 6ª</text><text x="120" y="346">5ª Armas blancas · 6ª Antiguas e históricas (6ª.2: anteriores al 1-1-1890)</text>
+<rect x="20" y="367" width="860" height="40" rx="8" fill="#efedff"/><text x="35" y="392" font-weight="700">7ª · 9ª</text><text x="120" y="392">7ª.2 Ballestas · 7ª.3 Lanzacabos · 7ª.6 Alarma (licencia E para 7ª.2 y 7ª.3) · 9ª Inutilizadas</text>
+<rect x="20" y="413" width="860" height="44" rx="8" fill="#fbebeb"/><text x="35" y="440" font-weight="700" fill="#b3261e">Prohibidas</text><text x="140" y="440">Silenciadores · cañones recortados · camufladas · combinadas con blancas · automáticas (de guerra)</text>
+</g>
+</svg>

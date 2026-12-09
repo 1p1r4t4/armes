@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="system-ui,Segoe UI,Arial" font-size="14">
+<title>Licencias D y E y documentos</title>
+<rect width="900" height="400" fill="#fff"/>
+<text x="450" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2328">Licencias D y E: lo que más preguntan</text>
+<rect x="20" y="45" width="420" height="250" rx="12" fill="#e5f4e4" stroke="#2f6b3a"/>
+<text x="230" y="78" text-anchor="middle" font-size="22" font-weight="800" fill="#2f6b3a">Licencia D</text>
+<g fill="#1f2328"><text x="40" y="110">• Rifles de caza mayor (2ª.2) y cañones</text><text x="52" y="128">estriados adaptables</text>
+<text x="40" y="156">• Solo se puede tener una</text>
+<text x="40" y="184">• Mayor de 18 años</text>
+<text x="40" y="212">• Vigencia 5 años</text>
+<text x="40" y="240">• Rifle en armero homologado</text>
+<text x="40" y="268">• Revista del arma cada 5 años</text></g>
+<rect x="460" y="45" width="420" height="250" rx="12" fill="#e7f1fb" stroke="#1f5c99"/>
+<text x="670" y="78" text-anchor="middle" font-size="22" font-weight="800" fill="#1f5c99">Licencia E</text>
+<g fill="#1f2328"><text x="480" y="110">• Categorías 3ª, 7ª.2 (ballestas) y 7ª.3</text>
+<text x="480" y="138">• Hasta 6 escopetas y 6 rifles de tiro</text><text x="492" y="156">deportivo (3ª.1)</text>
+<text x="480" y="184">• Afición a la caza: con la licencia de caza</text>
+<text x="480" y="212">• Vigencia 5 años</text>
+<text x="480" y="240">• Revista del arma cada 5 años, en el mes</text><text x="492" y="258">de renovación de la licencia</text></g>
+<rect x="20" y="310" width="860" height="78" rx="12" fill="#f9eeda" stroke="#8a5a00"/>
+<g fill="#1f2328"><text x="40" y="338"><tspan font-weight="700">Común:</tspan> visado cada 3 años desde los 67 · autorización temporal de uso de 3 meses · una guía de pertenencia por arma</text>
+<text x="40" y="364"><tspan font-weight="700">Menores:</tspan> escopeta desde 14 años, rifle desde 16, siempre acompañados de un mayor con licencia D, E o F</text></g>
+</svg>

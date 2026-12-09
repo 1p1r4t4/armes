@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="system-ui,Segoe UI,Arial" font-size="15">
+<title>Partes de una escopeta superpuesta</title>
+<rect width="900" height="330" fill="#fff"/>
+<text x="450" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2328">Escopeta superpuesta: partes principales</text>
+<!-- culata -->
+<path d="M40 175 L230 150 L300 150 L300 205 L250 205 L60 245 Q35 245 35 220 Z" fill="#b07a46" stroke="#5a3a1c" stroke-width="2"/>
+<!-- báscula -->
+<rect x="300" y="140" width="95" height="70" rx="8" fill="#9aa3ad" stroke="#3b4148" stroke-width="2"/>
+<!-- cañones -->
+<rect x="395" y="143" width="455" height="26" fill="#4a5058" stroke="#22262b" stroke-width="2"/>
+<rect x="395" y="171" width="455" height="26" fill="#4a5058" stroke="#22262b" stroke-width="2"/>
+<rect x="395" y="135" width="455" height="8" fill="#6f7780"/>
+<!-- choke -->
+<rect x="820" y="143" width="30" height="54" fill="#c9a227" opacity=".85"/>
+<!-- guardamano -->
+<path d="M405 197 L600 197 L590 222 L415 222 Z" fill="#b07a46" stroke="#5a3a1c" stroke-width="2"/>
+<!-- guardamonte y disparador -->
+<path d="M300 210 Q300 250 345 250 Q385 250 385 210" fill="none" stroke="#3b4148" stroke-width="4"/>
+<path d="M338 210 Q333 228 343 238" fill="none" stroke="#b3261e" stroke-width="5"/>
+<!-- seguro -->
+<rect x="300" y="132" width="26" height="9" rx="3" fill="#2f6b3a"/>
+<!-- punto de mira -->
+<circle cx="843" cy="131" r="4" fill="#c9a227" stroke="#22262b"/>
+<g fill="#1f2328">
+<line x1="130" y1="250" x2="130" y2="285" stroke="#888"/><text x="130" y="302" text-anchor="middle">Culata</text>
+<line x1="347" y1="140" x2="347" y2="75" stroke="#888"/><text x="347" y="68" text-anchor="middle" font-weight="700">Báscula *</text>
+<line x1="313" y1="132" x2="250" y2="100" stroke="#888"/><text x="230" y="95" text-anchor="middle">Seguro</text>
+<line x1="345" y1="250" x2="345" y2="285" stroke="#888"/><text x="345" y="302" text-anchor="middle">Guardamonte</text>
+<line x1="338" y1="232" x2="250" y2="265" stroke="#888"/><text x="205" y="270" text-anchor="middle" fill="#b3261e">Disparador</text>
+<line x1="600" y1="170" x2="600" y2="75" stroke="#888"/><text x="600" y="68" text-anchor="middle" font-weight="700">Cañones * (ánima lisa)</text>
+<line x1="620" y1="139" x2="700" y2="105" stroke="#888"/><text x="730" y="100" text-anchor="middle">Banda ventilada</text>
+<line x1="835" y1="197" x2="835" y2="255" stroke="#888"/><text x="835" y="272" text-anchor="middle">Choke</text><text x="890" y="290" text-anchor="end" font-size="12" fill="#6b6f76">(estrangulamiento de la boca)</text>
+<line x1="500" y1="222" x2="500" y2="265" stroke="#888"/><text x="500" y="282" text-anchor="middle">Guardamano</text>
+<text x="415" y="129" font-size="12" fill="#6b6f76">recámaras ←</text>
+<text x="770" y="128" font-size="12" fill="#6b6f76">punto de mira</text>
+</g>
+<text x="450" y="322" text-anchor="middle" font-size="13" fill="#2f6b3a">* Piezas fundamentales de la escopeta según el Reglamento: báscula y cañón.</text>
+</svg>
